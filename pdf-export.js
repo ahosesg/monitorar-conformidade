@@ -277,6 +277,7 @@
       startY: y,
       head,
       body,
+      rowPageBreak: "avoid",
       margin: { left: margin, right: margin, bottom: 16 },
       theme: "grid",
       styles: {
