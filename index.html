@@ -14,12 +14,9 @@
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
-      <a class="brand" href="#topo" aria-label="Verificador de Conformidade MonitorAr">
-        <div class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M3 12h4l2.5-6 4 12 2.5-6H21"/>
-          </svg>
-        </div>
+      <a class="brand" href="#topo" aria-label="Verificador de Conformidade MonitorAr — MPGA/IFPE">
+        <img class="brand-logo" src="./assets/logo-ifpe.png" alt="Instituto Federal de Pernambuco (IFPE)" width="96" height="43">
+        <div class="brand-divider" aria-hidden="true"></div>
         <div>
           <div class="brand-title">Verificador MonitorAr</div>
           <div class="brand-sub">Protocolo Técnico MPGA / IFPE · v1.0</div>
@@ -474,13 +471,16 @@ python3 scripts/verificador_rapido_monitorar.py \
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <div class="footer-title">Verificador de Conformidade de Dados do MonitorAr</div>
+      <div class="footer-brand">
+        <img class="footer-logo" src="./assets/logo-ifpe.png" alt="Instituto Federal de Pernambuco (IFPE)" width="112" height="50">
         <div>
-          Produto Técnico-Tecnológico · Mestrado Profissional em Gestão Ambiental (MPGA / IFPE Recife) · Linha de Pesquisa 1: Gestão para Sustentabilidade.
-        </div>
-        <div style="margin-top:4px;color:#738399;">
-          Autor: André Henrique Oliveira Santos · Orientação: Prof. Dr. Anselmo Cesar Vasconcelos Bezerra e Prof. Dr. Robson Silva Passos · Licença MIT.
+          <div class="footer-title">Verificador de Conformidade de Dados do MonitorAr</div>
+          <div>
+            Produto Técnico-Tecnológico · Mestrado Profissional em Gestão Ambiental (MPGA / IFPE Recife) · Linha de Pesquisa 1: Gestão para Sustentabilidade.
+          </div>
+          <div style="margin-top:4px;color:#738399;">
+            Autor: André Henrique Oliveira Santos · Orientação: Prof. Dr. Anselmo Cesar Vasconcelos Bezerra e Prof. Dr. Robson Silva Passos · Licença MIT.
+          </div>
         </div>
       </div>
       <div class="footer-links">
@@ -499,6 +499,7 @@ python3 scripts/verificador_rapido_monitorar.py \
   <script src="https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.4/dist/jspdf.plugin.autotable.min.js"></script>
 
   <!-- Aplicação -->
+  <script src="./ifpe-logo-data.js"></script>
   <script src="./verifier.js"></script>
   <script src="./pdf-export.js"></script>
   <script src="./app.js"></script>

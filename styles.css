@@ -140,14 +140,17 @@ button, input, select {
   text-decoration: none;
 }
 
-.brand-mark {
-  width: 34px;
-  height: 34px;
-  border-radius: 8px;
-  background: var(--ink-primary);
-  color: #FFFFFF;
-  display: grid;
-  place-items: center;
+.brand-logo {
+  height: 38px;
+  width: auto;
+  display: block;
+  flex-shrink: 0;
+}
+
+.brand-divider {
+  width: 1px;
+  height: 30px;
+  background: var(--border-strong);
   flex-shrink: 0;
 }
 
@@ -1275,6 +1278,20 @@ table.criteria-table tr:last-child td {
   justify-content: space-between;
   gap: 16px 32px;
   align-items: flex-start;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.footer-logo {
+  height: 44px;
+  width: auto;
+  display: block;
+  flex-shrink: 0;
 }
 
 .footer-title {
